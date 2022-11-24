@@ -4,6 +4,8 @@
 * Yuxi Chen
 * Luke Wismer
 
+**Warning: There is a bug in the list venue function for the 1m dataset, please do not run it on the 1m dataset.**
+
 ## General Overview
 
 The application is split into two main sections, the first is a program that allows us to load data from a JSON file into a mongo database and creates indexes to simplify querying. The second part is a user interface to interact with the loaded JSON file.
