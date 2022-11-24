@@ -24,6 +24,10 @@ The user should be able to enter a number n and see a listing of the top n venue
 
 The user should be able to add an article to the collection by providing a unique id, a title, a list of authors, and a year.
 
+### Search an Author
+
+The user will be able to search for an author based on a user-inputted keyword. They will be returned results of all authors' names their keyword matches and each author's respective number of publications. Then the user will be able to select an author to view more information such as name, year, and venue of every publication by that author (the results are sorted in descending order based on the year published).
+
 ### MenuHelper
 This file contains methods that are meant to help us create menus for our application; this includes obtaining input from our users and error handling. It is imported by every single screen class to create standardized menus throughout the application.
 
@@ -69,6 +73,12 @@ Approximate time spent: 10h
 - Worked to find a solution for counting the number of referenced articles
 
 ### Luke
+
+Approximate time spent: 8h
+- Built version 1 of author keyword searching
+- Created a custom author cache class for version 1
+- Helped finalize the search for authors
+- Performed testing across different tasks to ensure functionality
 
 ### Yuxi
 
